@@ -22,15 +22,10 @@ SOFTWARE.
 
 ---
 
-## Atribuciones
+Alcance: esta licencia cubre solo el código propio de NexoraSys. No cubre los
+componentes de terceros ni los archivos heredados de KaliSetupBeta (ZLCube), que
+conservan su autoría y su licencia. El detalle está en THIRD_PARTY_NOTICES.md.
 
-Este proyecto incluye configuraciones y componentes de:
-
-- mehedirm6244 (https://github.com/mehedirm6244)
-- LinuxScoop (https://github.com/linuxscoop)
-- xJackSx (https://github.com/xJackSx/)
-- Mr.Pr1ngl3s (https://github.com/MrPr1ngl3s)
-- S4vitar (https://github.com/s4vitar)
-- ZLCube (https://github.com/zlcube) - Proyecto base original
-
-Consulta los repositorios originales para sus licencias específicas.
+Scope: this license covers NexoraSys' own code only. It does not cover third-party
+components or files inherited from KaliSetupBeta (ZLCube), which keep their own
+authorship and license. See THIRD_PARTY_NOTICES.md for details.

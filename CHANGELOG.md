@@ -2,6 +2,11 @@
 
 Todos los cambios notables en este proyecto serán documentados aquí.
 
+## [Sin publicar]
+
+### Cambiado
+- La licencia MIT se limita de forma explícita al código propio. El nuevo `THIRD_PARTY_NOTICES.md` detalla el origen y la licencia de los componentes de terceros.
+
 ## [4.0.1] - 2027-01-02
 
 ### Corregido

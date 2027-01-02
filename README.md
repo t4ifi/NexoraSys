@@ -5,7 +5,7 @@
 [![Kali Linux](https://img.shields.io/badge/Kali-Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
 [![Debian 13](https://img.shields.io/badge/Debian-13-A81D33?style=for-the-badge&logo=debian&logoColor=white)](https://www.debian.org/)
 [![XFCE](https://img.shields.io/badge/XFCE-4.20-2284F2?style=for-the-badge&logo=xfce&logoColor=white)](https://www.xfce.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Código propio: MIT](https://img.shields.io/badge/C%C3%B3digo_propio-MIT-yellow.svg?style=for-the-badge)](#licencia)
 
 ![Escritorio](docs/preview/desktop.png)
 
@@ -148,6 +148,8 @@ Más ayuda en [solución de problemas](docs/SOLUCION-DE-PROBLEMAS.md) y [estabil
 
 ## Capturas
 
+Estas capturas, y la del inicio, proceden de [KaliSetupBeta](https://github.com/ZLCube/KaliSetupBeta), el proyecto original de ZLCube.
+
 | Inicio de sesión | Bloqueo |
 |---|---|
 | ![Inicio de sesión](docs/preview/login.png) | ![Bloqueo](docs/preview/lockscreen.png) |
@@ -187,8 +189,8 @@ Este proyecto es una recopilación y mejora de configuraciones de múltiples fue
 - [xJackSx](https://github.com/xJackSx/) - Configuraciones XFCE
 - [Mr.Pr1ngl3s](https://github.com/MrPr1ngl3s) - Scripts y utilidades
 - [S4vitar](https://github.com/s4vitar) - Inspiración y herramientas
-- [ZLCube](https://github.com/zlcube) - Proyecto original base
+- [ZLCube](https://github.com/zlcube) - Proyecto original base, [KaliSetupBeta](https://github.com/ZLCube/KaliSetupBeta)
 
 ## Licencia
 
-MIT. Ver [LICENSE](LICENSE).
+El código propio de NexoraSys tiene licencia [MIT](LICENSE). Los iconos, temas, fuentes, fondos, capturas y demás archivos de terceros conservan su propia licencia, y algunos no tienen una publicada. Antes de reutilizarlos, consulta [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
