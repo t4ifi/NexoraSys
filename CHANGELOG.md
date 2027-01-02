@@ -2,6 +2,11 @@
 
 Todos los cambios notables en este proyecto serán documentados aquí.
 
+## [4.0.1] - 2027-01-02
+
+### Corregido
+- Kitty ya no muestra «color.ini has already been included» al abrirse cuando tu `kitty.conf` también carga ese archivo.
+
 ## [4.0.0] - 2027-01-02
 
 ### Cambiado

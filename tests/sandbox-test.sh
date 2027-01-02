@@ -226,6 +226,18 @@ echo "Cambio de nombre (instalación de KaliCustom441)"
     exit "$fails"
 ); fails=$((fails + $?))
 
+echo "Kitty"
+(
+    fails=0 k="$HOME/.config/kitty" CUR_COMP=c7; RUN_DIR=""; mkdir -p "$k"
+    printf 'include color.ini\n' > "$k/kitty.conf"; echo mio > "$k/color.ini"
+    source "$ROOT_DIR/modules/30-apps.sh"; apt_ensure() { :; }
+    run_begin; quiet mod_kitty_install; run_end
+    t "ningún archivo se incluye dos veces" is "$(cat "$k"/*.conf | grep '^include' | sort | uniq -d)" ""
+    t "los archivos incluidos existen" eval 'for f in $(sed -n "s/^include //p" "$k"/*.conf); do [[ -f "$k/$f" ]] || exit 1; done'
+    t "no toca los colores del usuario" is "$(cat "$k/color.ini")" mio
+    exit "$fails"
+); fails=$((fails + $?))
+
 echo "APT falla la primera vez"
 (
     fails=0 CUR_COMP=c6; RUN_DIR=""; run_begin; n=0; : > "$STUB/plan"; rm -f "$STUB/calls"

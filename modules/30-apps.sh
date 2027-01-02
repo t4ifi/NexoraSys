@@ -55,9 +55,15 @@ mod_zsh_verify() { zsh -n "$HOME/.zshrc" && zsh -n "$NX_CONFIG/zshrc.zsh"; }
 
 register kitty default "Terminal Kitty"
 mod_kitty_install() {
+    local tmp
     apt_ensure kitty
-    install_file "$ROOT_DIR/Config/kitty/color.ini" "$HOME/.config/kitty/color.ini"
-    install_file "$ROOT_DIR/Config/kitty/kitty.conf" "$HOME/.config/kitty/nexorasys.conf"
+    # kitty avisa al abrirse si un archivo se incluye dos veces, y el kitty.conf del
+    # usuario puede cargar ya su color.ini: los colores se instalan con nombre propio
+    install_file "$ROOT_DIR/Config/kitty/color.ini" "$HOME/.config/kitty/nexorasys-colors.ini"
+    tmp=$(mktemp)
+    sed 's/^include color\.ini/include nexorasys-colors.ini/' "$ROOT_DIR/Config/kitty/kitty.conf" > "$tmp"
+    install_file "$tmp" "$HOME/.config/kitty/nexorasys.conf"
+    rm -f "$tmp"
     ensure_block "$HOME/.config/kitty/kitty.conf" kitty fin "#" "" "include nexorasys.conf"
 }
 
